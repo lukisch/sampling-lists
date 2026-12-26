@@ -1,5 +1,9 @@
 # Predicting prefixes with finite lists
 
+[![DOI 10.5281/zenodo.25649167](https://zenodo.org/badge/DOI/10.5281/zenodo.25649167.svg)](https://doi.org/10.5281/zenodo.25649167)
+
+[English paper](https://zenodo.org/records/25649167/files/SamplingLists_en.pdf) · [Deutsche Fassung](https://zenodo.org/records/25649167/files/SamplingLists_ger.pdf)
+
 Finite examples for [Lukas Geiger](https://orcid.org/0009-0005-7296-1534), *Predicting prefixes with finite lists in high computably enumerable degrees* (2026).
 
 A prediction algorithm may offer several guesses for the first bits of a binary sequence. These examples show how to pick one word against many weighted guesses and how to distribute candidate words across a window of requests. They also show why equal guesses can occupy different slots.
